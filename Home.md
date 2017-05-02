@@ -1,1 +1,20 @@
-Welcome to the swift3-base-project wiki!
+# Welcome to our Swift 3 Base Project wiki!
+
+The purpose of this wiki is to explain some of the development decisions that we've made in Lateral View when working on Swift 3 projects.
+
+## Common files
+* The Strings file
+* The Colors file
+* The Fonts file
+* The Identifiers file
+* The Settings file
+
+## Recommendations
+* The Extensions Pack
+* [How to build an SDK](How-to-build-an-SDK)
+* Using IBInspectable and IBDesignable views
+
+## Guidelines
+* Coding guidelines
+* Approval guidelines for PRs
+* [Introduction to Swift](Introduction-to-Swift)
