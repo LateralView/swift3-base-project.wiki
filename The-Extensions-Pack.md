@@ -45,6 +45,33 @@ static func today() -> Date
 Returns the current day without any time information. 
 
 ### String
+
+```swift
+var stringByRemovingWhitespaces: String
+```
+Returns a String value without any whitespaces
+
+```swift
+var isValidMail : Bool
+```
+Returns `true` if the provided String is a valid email address
+
+```swift
+var isEmpty : Bool
+```
+Returns `true` if the String is an empty string or exclusively formed by whitespaces and newline characters
+
+```swift
+var isValidInteger : Bool
+```
+Returns `true` if the String is a valid representation of an integer number.
+
+
+```swift
+func heightWithConstrainedWidth(width: CGFloat, font: UIFont) -> CGFloat
+```
+Returns the height of a string rendered with the specified font, constrained to the specified width.
+
 ### UIDevice
 ### UIImage
 ### UIView
