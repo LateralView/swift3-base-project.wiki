@@ -1,5 +1,3 @@
-# How to build an SDK
-
 Your app should have at least two different and separate layers:
 
 * Business model classes (stuff like `Animal`, `Cat`, `Dog`...)
