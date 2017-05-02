@@ -86,6 +86,51 @@ Returns a ScreenType enum value specifying what kind of screen size is available
 
 ### UIImage
 
+```swift
+func resize(toWidth width: CGFloat) -> UIImage?
+```
+Returns a resized version of an image, set to the specified width, keeping the previous aspect ratio.
 
 ### UIView
+
+```swift
+var cornerRadius: CGFloat
+```
+Sets the corner radius of a view. This is an inspectable property
+
+```swift
+var borderWidth: CGFloat
+```
+Sets the border width of a view. This is an inspectable property
+
+```swift
+var borderColor: UIColor?
+```
+Sets the border color of a view. This is an inspectable property
+
 ### UIViewController
+
+```swift
+func presentAlert(
+        title: String?  = "",
+        message: String?,
+        buttonTitle: String = Strings.DefaultPositive,
+        actions: [UIAlertAction]? = nil
+    )
+```
+Provides a simplified way to display an alert controller.
+
+```swift
+func startLoading()
+```
+Starts the network activity indicator
+
+```swift
+func stopLoading()
+```
+Stops the network activity indicator
+
+```swift
+func removeBackButton()
+```
+Removes a view controller's back button by assigning a bar button item with no associated action
