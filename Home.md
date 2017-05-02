@@ -11,7 +11,7 @@ The purpose of this wiki is to explain some of the development decisions that we
 
 ## Recommendations
 * The Extensions Pack
-* How to build an SDK
+* [How to build an SDK](LateralView/swift3-base-project/wiki/How-to-build-an-SDK)
 * Using IBInspectable and IBDesignable views
 
 ## Guidelines
