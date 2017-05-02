@@ -4,7 +4,7 @@ The purpose of this wiki is to explain some of the development decisions that we
 
 ## Common files
 * [The Strings file](The-Strings-file)
-* The Colors file
+* [The Colors file](The-Colors-file)
 * The Fonts file
 * The Identifiers file
 * The Settings file
