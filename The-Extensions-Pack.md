@@ -73,8 +73,19 @@ func heightWithConstrainedWidth(width: CGFloat, font: UIFont) -> CGFloat
 Returns the height of a string rendered with the specified font, constrained to the specified width.
 
 ### UIDevice
+
+```swift
+var isPhone: Bool
+```
+Returns `true` if the current device is an iPhone
+
+```swift 
+var screenType: ScreenType
+```
+Returns a ScreenType enum value specifying what kind of screen size is available
+
 ### UIImage
+
+
 ### UIView
 ### UIViewController
-
-
