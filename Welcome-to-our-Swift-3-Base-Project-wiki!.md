@@ -1,5 +1,3 @@
-# Welcome to our Swift 3 Base Project wiki!
-
 The purpose of this wiki is to explain some of the development decisions that we've made in Lateral View when working on Swift 3 projects.
 
 ## Common files
