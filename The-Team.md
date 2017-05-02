@@ -1,7 +1,7 @@
 # Lateral View's iOS Team
 
-* Federico Nieto
-* Federico Mazzini
-* Fernando González
-* Leandro Tami
-* Pablo Dominé
+* Dominé, Pablo 
+* González, Fernando 
+* Mazzini, Federico 
+* Nieto, Federico
+* Tami, Leandro 
