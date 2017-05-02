@@ -18,3 +18,6 @@ The purpose of this wiki is to explain some of the development decisions that we
 * Coding guidelines
 * Approval guidelines for PRs
 * [Introduction to Swift](Introduction-to-Swift)
+
+## Others
+* [The team](The-Team)
