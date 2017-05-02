@@ -1,5 +1,3 @@
-# LV Coding Guidelines
-
 ## Programming 101
 
 * Use descriptive names for classes, attributes and events.
