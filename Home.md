@@ -15,7 +15,7 @@ The purpose of this wiki is to explain some of the development decisions that we
 * Using IBInspectable and IBDesignable views
 
 ## Guidelines
-* Coding guidelines
+* [Coding guidelines](Coding-Guidelines)
 * Approval guidelines for PRs
 * [Introduction to Swift](Introduction-to-Swift)
 
