@@ -10,7 +10,7 @@ The purpose of this wiki is to explain some of the development decisions that we
 * The Settings file
 
 ## Recommendations
-* The Extensions Pack
+* [The Extensions Pack](The-Extensions-Pack)
 * [How to build an SDK](How-to-build-an-SDK)
 * Using IBInspectable and IBDesignable views
 
