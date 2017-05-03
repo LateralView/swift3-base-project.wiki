@@ -2,6 +2,8 @@
 
 The purpose of this wiki is to explain some of the development decisions that we've made in Lateral View when working on Swift 3 projects.
 
+If you're looking for information about the base project [please read here instead](The-Base-Project).
+
 ## Common files
 * [The Strings file](The-Strings-file)
 * [The Colors file](The-Colors-file)
