@@ -8,7 +8,7 @@ The purpose of this wiki is to explain some of the development decisions that we
 * [The Fonts file](The-Fonts-File)
 * The Identifiers file
 * The Settings file
-* The Environment file
+* [The Environment file](The-Environment-File)
 
 ## Recommendations
 * [The Extensions Pack](The-Extensions-Pack)
