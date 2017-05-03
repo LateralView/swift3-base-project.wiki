@@ -6,7 +6,6 @@ The purpose of this wiki is to explain some of the development decisions that we
 * [The Strings file](The-Strings-file)
 * [The Colors file](The-Colors-file)
 * [The Fonts file](The-Fonts-File)
-* The Identifiers file
 * The Settings file
 * [The Environment file](The-Environment-File)
 
