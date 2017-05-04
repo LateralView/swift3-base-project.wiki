@@ -14,7 +14,7 @@ If you're looking for information about the base project [please read here inste
 ## Recommendations
 * [The Extensions Pack](The-Extensions-Pack)
 * [How to build an SDK](How-to-build-an-SDK)
-* Using IBInspectable and IBDesignable views
+* [Using IBInspectable and IBDesignable views](Using-IBInspectable-and-IBDesignable-views)
 
 ## Guidelines
 * [Coding guidelines](Coding-Guidelines)
