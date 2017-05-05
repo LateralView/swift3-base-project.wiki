@@ -91,6 +91,11 @@ func resize(toWidth width: CGFloat) -> UIImage?
 ```
 Returns a resized version of an image, set to the specified width, keeping the previous aspect ratio.
 
+```swift
+func imageWithColor(_ color: UIColor) -> UIImage?
+```
+Returns a 1x1 Image based on a color.
+
 ### UIView
 
 ```swift
