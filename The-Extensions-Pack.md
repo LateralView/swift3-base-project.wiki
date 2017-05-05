@@ -139,3 +139,10 @@ Stops the network activity indicator
 func removeBackButton()
 ```
 Removes a view controller's back button by assigning a bar button item with no associated action
+
+### UITextField
+
+```swift
+var placeHolderColor: UIColor?
+```
+@IBInspectable for adding a placeholder to a textfield.
