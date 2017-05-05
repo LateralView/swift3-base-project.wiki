@@ -145,4 +145,4 @@ Removes a view controller's back button by assigning a bar button item with no a
 ```swift
 var placeHolderColor: UIColor?
 ```
-@IBInspectable for adding a placeholder to a textfield.
+@IBInspectable for changing the textfield placeholder color.
