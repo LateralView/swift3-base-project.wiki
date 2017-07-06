@@ -23,3 +23,4 @@ If you're looking for information about the base project [please read here inste
 
 ## Others
 * [The team](The-Team)
+* [Renaming-the-project](Renaming-the-project)
