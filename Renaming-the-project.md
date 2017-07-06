@@ -1,1 +1,3 @@
 To rename the project, provide run the bash script included in the project folder. You can rename the project as many times as you want. So the script asks for the current (old) project name and then asks for a new project name, and renames all the corresponding files.
+
+IMPORTANT: Note that this script needs to do a git init to work, and also needs to automatically apply the first two commits. So do this BEFORE creating a git repository in the project folder.
