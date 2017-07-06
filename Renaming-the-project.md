@@ -1,0 +1,1 @@
+To rename the project, provide run the bash script included in the project folder. You can rename the project as many times as you want. So the script asks for the current (old) project name and then asks for a new project name, and renames all the corresponding files.
