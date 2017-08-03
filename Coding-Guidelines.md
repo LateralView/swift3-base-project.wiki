@@ -16,11 +16,11 @@
 
 ## Keeping up with iOS 
 
-* Stop using XIBs! (unless absolutely necessary)
+* Stop using XIB and use Storyboards instead (unless absolutely necessary)
 * Never use obsolete APIs unless you're targeting an older iOS version
 * Do not abuse ! and ?. Learn the actual logic about optionals and use them with full knowledge of what they mean.
 * In Swift avoid using prefixes such as 'set' and 'get' in method names. Use variable properties with accessors.
-* All IBOutlets must be weak! (unless you know what you're doing!)
+* Latest Apple recommendations indicate that all IBOutlets should be strong
 * Do NOT modify view frames directly or add subviews unless you truly know what you're doing. 
 * ALWAYS use auto layout.
 * Use CocoaPods for all external frameworks that support it. Beware about modifying code from pods, changes might be lost!
@@ -34,7 +34,7 @@
 * All code identifiers, code comments and git commits should be in English
 * By default we only support the current iOS version and the one before that (unless explicitly stated otherwise)
 * Do NOT change your development environment (Xcode version) or iOS version without discussing it first with your colleagues
-* A singleton of Class should always be Class.defaultClass
+* A singleton instance of Class should always be Class.shared
 
 ## Using git
 
